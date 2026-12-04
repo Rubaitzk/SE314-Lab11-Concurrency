@@ -1,0 +1,13 @@
+# Compiled Java classes & Eclipse build output
+bin/
+*.class
+
+# Screenshots and local report artifacts
+screenshots/
+*.docx
+
+# Eclipse metadata & temp files
+.settings/
+.metadata/
+~$*
+*.tmp
